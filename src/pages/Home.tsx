@@ -1,0 +1,142 @@
+import { lazy, Suspense } from "react";
+import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
+import { HiArrowRight, HiDownload } from "react-icons/hi";
+import { FaGithub } from "react-icons/fa";
+import PageTransition from "@/components/PageTransition";
+import TypingText from "@/components/TypingText";
+import AnimatedSection from "@/components/AnimatedSection";
+import pratikImg from "@/assets/pratik.png";
+
+const HeroScene = lazy(() => import("@/components/HeroScene"));
+
+const projects = [
+  { title: "BolChal", desc: "A modern conversational chatbot built with Flutter and powered by the Gemini API.", tags: ["Flutter", "Gemini API"] },
+  { title: "Learn Loop App", desc: "A full-stack learning platform with JWT auth, OTP verification, and CRUD operations.", tags: ["Flutter", "Node.js"] },
+  { title: "GharKhoj App", desc: "A property finder app for Nepal with map integration and search.", tags: ["Flutter", "Google Maps"] },
+];
+
+const Home = () => (
+  <PageTransition>
+    {/* Hero */}
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <Suspense fallback={null}>
+        <HeroScene />
+      </Suspense>
+      <div className="container-narrow mx-auto px-4 sm:px-6 flex flex-col lg:flex-row items-center gap-10 lg:gap-16 pt-20">
+        <motion.div
+          className="flex-1 text-center lg:text-left"
+          initial={{ opacity: 0, x: -40 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.7 }}
+        >
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.2 }}
+            className="text-sm font-medium text-muted-foreground mb-3 tracking-wider uppercase"
+          >
+            Hello, I'm
+          </motion.p>
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-4 leading-tight">
+            Pratik <span className="gradient-text">Kattel</span>
+          </h1>
+          <div className="text-lg sm:text-xl mb-6 h-8">
+            <TypingText />
+          </div>
+          <p className="text-muted-foreground max-w-md mx-auto lg:mx-0 mb-8 leading-relaxed">
+            Passionate developer from Nepal, building beautiful cross-platform apps with Flutter and robust backends with Node.js.
+          </p>
+          <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
+            <Link
+              to="/projects"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm bg-primary text-primary-foreground hover:opacity-90 transition-opacity glow-sm"
+            >
+              View Projects <HiArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm glass border-border hover:border-primary/50 transition-colors"
+            >
+              Contact Me
+            </Link>
+            <a
+              href="/cv/Pratik_Kattel_CV.pdf"
+              download
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm glass border-border hover:border-primary/50 transition-colors"
+            >
+              <HiDownload className="w-4 h-4" /> Download CV
+            </a>
+          </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.7, delay: 0.2 }}
+          className="flex-shrink-0"
+        >
+          <div className="relative">
+            <div className="absolute -inset-4 rounded-full opacity-30 blur-2xl" style={{ background: "linear-gradient(135deg, hsl(190 95% 50%), hsl(260 80% 60%))" }} />
+            <img
+              src={pratikImg}
+              alt="Pratik Kattel"
+              width={280}
+              height={280}
+              className="relative w-56 h-56 sm:w-64 sm:h-64 lg:w-72 lg:h-72 rounded-full object-cover ring-2 ring-primary/30 animate-float"
+            />
+          </div>
+        </motion.div>
+      </div>
+    </section>
+
+    {/* Featured Projects */}
+    <section className="section-padding">
+      <div className="container-narrow mx-auto">
+        <AnimatedSection>
+          <div className="flex items-center justify-between mb-10">
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
+              Featured <span className="gradient-text">Projects</span>
+            </h2>
+            <Link to="/projects" className="text-sm text-primary hover:underline flex items-center gap-1">
+              View all <HiArrowRight className="w-3 h-3" />
+            </Link>
+          </div>
+        </AnimatedSection>
+        <div className="grid md:grid-cols-3 gap-6">
+          {projects.map((p, i) => (
+            <AnimatedSection key={p.title} delay={i * 0.1}>
+              <div className="glass gradient-border rounded-xl p-6 hover:-translate-y-2 transition-transform duration-300">
+                <h3 className="text-lg font-semibold text-foreground mb-2">{p.title}</h3>
+                <p className="text-sm text-muted-foreground mb-4">{p.desc}</p>
+                <div className="flex gap-2">
+                  {p.tags.map((t) => (
+                    <span key={t} className="text-xs px-2.5 py-1 rounded-full bg-primary/10 text-primary">{t}</span>
+                  ))}
+                </div>
+              </div>
+            </AnimatedSection>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {/* GitHub Stats */}
+    <section className="section-padding">
+      <div className="container-narrow mx-auto text-center">
+        <AnimatedSection>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-8">
+            GitHub <span className="gradient-text">Activity</span>
+          </h2>
+        </AnimatedSection>
+        <AnimatedSection delay={0.1}>
+          <a href="https://github.com/Pratik-Kattel" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm glass border-border hover:border-primary/50 transition-colors">
+            <FaGithub className="w-5 h-5" /> View GitHub Profile
+          </a>
+        </AnimatedSection>
+      </div>
+    </section>
+  </PageTransition>
+);
+
+export default Home;

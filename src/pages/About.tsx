@@ -1,0 +1,111 @@
+import PageTransition from "@/components/PageTransition";
+import AnimatedSection from "@/components/AnimatedSection";
+import { motion } from "framer-motion";
+import { HiDownload, HiAcademicCap, HiCode, HiLightBulb } from "react-icons/hi";
+import pratikImg from "@/assets/pratik.png";
+
+const timeline = [
+  { year: "2023", title: "First Lines of Code", desc: "Took the first step into the world of programming, exploring the fundamentals and sparking a lasting curiosity." },
+  { year: "2024", title: "Got Serious About Development", desc: "Shifted from casual learning to dedicated practice — diving deeper into problem-solving and building real skills." },
+  { year: "2025", title: "Discovered Flutter", desc: "Found the perfect framework for building beautiful cross-platform apps and committed to mastering it." },
+  { year: "2026", title: "Building & Shipping Projects", desc: "Turning ideas into real applications — from AI chatbots to full-stack platforms — and continuing to grow every day." },
+];
+
+const goals = [
+  { icon: <HiCode className="w-6 h-6" />, title: "Full-Stack Mastery", desc: "Become proficient in advanced architectures and system design." },
+  { icon: <HiAcademicCap className="w-6 h-6" />, title: "Continuous Learning", desc: "Stay updated with emerging technologies and best practices." },
+  { icon: <HiLightBulb className="w-6 h-6" />, title: "Impactful Products", desc: "Build products that solve real problems for people in Nepal and beyond." },
+];
+
+const About = () => (
+  <PageTransition>
+    <section className="section-padding pt-28">
+      <div className="container-narrow mx-auto">
+        {/* Header */}
+        <div className="flex flex-col lg:flex-row items-center gap-10 mb-20">
+          <AnimatedSection>
+            <motion.div
+              whileHover={{ scale: 1.03 }}
+              className="relative flex-shrink-0"
+            >
+              <div className="absolute -inset-3 rounded-2xl opacity-20 blur-xl" style={{ background: "linear-gradient(135deg, hsl(190 95% 50%), hsl(260 80% 60%))" }} />
+              <img
+                src={pratikImg}
+                alt="Pratik Kattel"
+                loading="lazy"
+                width={300}
+                height={300}
+                className="relative w-56 h-56 sm:w-72 sm:h-72 rounded-2xl object-cover ring-2 ring-primary/20"
+              />
+            </motion.div>
+          </AnimatedSection>
+          <AnimatedSection delay={0.15}>
+            <div>
+              <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+                About <span className="gradient-text">Me</span>
+              </h1>
+              <p className="text-muted-foreground leading-relaxed mb-4">
+                I'm Pratik Kattel, a passionate software developer from Nepal specializing in Flutter and Node.js.
+                I love building cross-platform mobile apps that are beautiful, performant, and user-friendly.
+              </p>
+              <p className="text-muted-foreground leading-relaxed mb-6">
+                When I'm not coding, I'm exploring new technologies, contributing to open source, or hiking in the beautiful mountains of Nepal.
+              </p>
+              <a
+                href="/cv/Pratik_Kattel_CV.pdf"
+                download
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg font-medium text-sm bg-primary text-primary-foreground hover:opacity-90 transition-opacity"
+              >
+                <HiDownload className="w-4 h-4" /> Download CV
+              </a>
+            </div>
+          </AnimatedSection>
+        </div>
+
+        {/* Timeline */}
+        <AnimatedSection>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 text-center">
+            My <span className="gradient-text">Journey</span>
+          </h2>
+        </AnimatedSection>
+        <div className="relative max-w-2xl mx-auto mb-20">
+          <div className="absolute left-4 sm:left-1/2 top-0 bottom-0 w-px bg-border" />
+          {timeline.map((item, i) => (
+            <AnimatedSection key={item.year} delay={i * 0.1}>
+              <div className={`relative flex items-start gap-6 mb-10 ${i % 2 === 0 ? "sm:flex-row" : "sm:flex-row-reverse"}`}>
+                <div className="absolute left-4 sm:left-1/2 w-3 h-3 rounded-full bg-primary -translate-x-1.5 mt-1.5 ring-4 ring-background" />
+                <div className={`ml-10 sm:ml-0 sm:w-1/2 ${i % 2 === 0 ? "sm:pr-10 sm:text-right" : "sm:pl-10"}`}>
+                  <span className="text-xs font-semibold text-primary">{item.year}</span>
+                  <h3 className="text-lg font-semibold text-foreground">{item.title}</h3>
+                  <p className="text-sm text-muted-foreground">{item.desc}</p>
+                </div>
+              </div>
+            </AnimatedSection>
+          ))}
+        </div>
+
+        {/* Goals */}
+        <AnimatedSection>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 text-center">
+            Career <span className="gradient-text">Goals</span>
+          </h2>
+        </AnimatedSection>
+        <div className="grid md:grid-cols-3 gap-6">
+          {goals.map((g, i) => (
+            <AnimatedSection key={g.title} delay={i * 0.1}>
+              <div className="glass gradient-border rounded-xl p-6 text-center hover:-translate-y-1 transition-transform">
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-primary/10 text-primary mb-4">
+                  {g.icon}
+                </div>
+                <h3 className="text-lg font-semibold text-foreground mb-2">{g.title}</h3>
+                <p className="text-sm text-muted-foreground">{g.desc}</p>
+              </div>
+            </AnimatedSection>
+          ))}
+        </div>
+      </div>
+    </section>
+  </PageTransition>
+);
+
+export default About;

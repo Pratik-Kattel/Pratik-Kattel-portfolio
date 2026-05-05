@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { HiMenu, HiX, HiDownload } from "react-icons/hi";
 import pratikImg from "@/assets/pratik.png";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const navItems = [
   { path: "/", label: "Home" },
@@ -78,16 +79,20 @@ const Navbar = memo(() => {
             <HiDownload className="w-4 h-4" />
             CV
           </a>
+          <ThemeToggle className="ml-2" />
         </div>
 
-        {/* Mobile toggle */}
-        <button
-          onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden p-2 text-foreground"
-          aria-label="Toggle menu"
-        >
-          {isOpen ? <HiX className="w-6 h-6" /> : <HiMenu className="w-6 h-6" />}
-        </button>
+        {/* Mobile actions */}
+        <div className="md:hidden flex items-center gap-2">
+          <ThemeToggle />
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            className="p-2 text-foreground"
+            aria-label="Toggle menu"
+          >
+            {isOpen ? <HiX className="w-6 h-6" /> : <HiMenu className="w-6 h-6" />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile menu */}

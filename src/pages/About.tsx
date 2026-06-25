@@ -2,6 +2,7 @@ import PageTransition from "@/components/PageTransition";
 import AnimatedSection from "@/components/AnimatedSection";
 import { motion } from "framer-motion";
 import { HiDownload, HiAcademicCap, HiCode, HiLightBulb } from "react-icons/hi";
+import { HiBriefcase } from "react-icons/hi2";
 import pratikImg from "@/assets/pratik.png";
 
 const timeline = [
@@ -17,6 +18,16 @@ const goals = [
   { icon: <HiLightBulb className="w-6 h-6" />, title: "Impactful Products", desc: "Build products that solve real problems for people in Nepal and beyond." },
 ];
 
+const experience = [
+  {
+    role: "Flutter Developer Intern",
+    company: "Tech Trendo Multipurpose Company",
+    period: "2026 — Present",
+    desc: "Contributing to real-world projects, building cross-platform applications with Flutter, and collaborating with the team on production-grade software.",
+    tags: ["Flutter", "Node.js", "Teamwork"],
+  },
+];
+
 const About = () => (
   <PageTransition>
     <section className="section-padding pt-28">
@@ -24,10 +35,7 @@ const About = () => (
         {/* Header */}
         <div className="flex flex-col lg:flex-row items-center gap-10 mb-20">
           <AnimatedSection>
-            <motion.div
-              whileHover={{ scale: 1.03 }}
-              className="relative flex-shrink-0"
-            >
+            <motion.div whileHover={{ scale: 1.03 }} className="relative flex-shrink-0">
               <div className="absolute -inset-3 rounded-2xl opacity-20 blur-xl" style={{ background: "linear-gradient(135deg, hsl(190 95% 50%), hsl(260 80% 60%))" }} />
               <img
                 src={pratikImg}
@@ -100,6 +108,42 @@ const About = () => (
                 <h3 className="text-lg font-semibold text-foreground mb-2">{g.title}</h3>
                 <p className="text-sm text-muted-foreground">{g.desc}</p>
               </div>
+            </AnimatedSection>
+          ))}
+        </div>
+
+        {/* Work Experience */}
+        <AnimatedSection>
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 mt-20 text-center">
+            Work <span className="gradient-text">Experience</span>
+          </h2>
+        </AnimatedSection>
+        <div className="max-w-3xl mx-auto space-y-6">
+          {experience.map((exp, i) => (
+            <AnimatedSection key={exp.company} delay={i * 0.1}>
+              <motion.div
+                whileHover={{ y: -4 }}
+                className="glass gradient-border rounded-xl p-6 sm:p-8 flex flex-col sm:flex-row gap-5"
+              >
+                <div className="flex-shrink-0">
+                  <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-primary/10 text-primary">
+                    <HiBriefcase className="w-7 h-7" />
+                  </div>
+                </div>
+                <div className="flex-1">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+                    <h3 className="text-lg font-semibold text-foreground">{exp.role}</h3>
+                    <span className="text-xs font-semibold text-primary">{exp.period}</span>
+                  </div>
+                  <p className="text-sm font-medium gradient-text mb-3">{exp.company}</p>
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-4">{exp.desc}</p>
+                  <div className="flex flex-wrap gap-2">
+                    {exp.tags.map((t) => (
+                      <span key={t} className="text-xs px-2.5 py-1 rounded-full bg-primary/10 text-primary">{t}</span>
+                    ))}
+                  </div>
+                </div>
+              </motion.div>
             </AnimatedSection>
           ))}
         </div>

@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "framer-motion";
 import { ReactNode, memo } from "react";
 
@@ -7,10 +9,10 @@ interface Props {
 
 const PageTransition = memo(({ children }: Props) => (
   <motion.div
-    initial={{ opacity: 0, y: 20 }}
+    initial={{ opacity: 0, y: 15 }}
     animate={{ opacity: 1, y: 0 }}
     exit={{ opacity: 0, y: -10 }}
-    transition={{ duration: 0.4, ease: "easeOut" }}
+    transition={{ duration: 0.35, ease: "easeOut" }}
   >
     {children}
   </motion.div>

@@ -1,9 +1,13 @@
+"use client";
+
 import { useState, useEffect, memo } from "react";
 
 const phrases = [
-  "Flutter Developer",
-  "Node.js Enthusiast",
-  "Always Learning 🚀",
+  "Chief Administrative Officer @ Tech Trendo",
+  "Full Stack Engineer",
+  "Flutter & Dart Specialist",
+  "Django & Node.js Backend Architect",
+  "Available for High-Impact Roles 🚀",
 ];
 
 const TypingText = memo(() => {
@@ -19,7 +23,7 @@ const TypingText = memo(() => {
           if (charIndex < current.length) {
             setCharIndex((c) => c + 1);
           } else {
-            setTimeout(() => setDeleting(true), 1500);
+            setTimeout(() => setDeleting(true), 1600);
           }
         } else {
           if (charIndex > 0) {
@@ -30,13 +34,13 @@ const TypingText = memo(() => {
           }
         }
       },
-      deleting ? 40 : 80
+      deleting ? 35 : 70
     );
     return () => clearTimeout(timeout);
   }, [charIndex, deleting, phraseIndex]);
 
   return (
-    <span className="text-primary">
+    <span className="text-primary font-semibold">
       {phrases[phraseIndex].slice(0, charIndex)}
       <span className="animate-pulse">|</span>
     </span>

@@ -1,3 +1,5 @@
+"use client";
+
 import { useRef, useMemo, memo, useEffect, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import * as THREE from "three";
@@ -55,7 +57,7 @@ const HeroScene = memo(() => {
   }, []);
 
   return (
-    <div ref={containerRef} className="absolute inset-0 -z-10">
+    <div ref={containerRef} className="absolute inset-0 -z-10 pointer-events-none">
       {visible && (
         <Canvas
           dpr={[1, 1.5]}

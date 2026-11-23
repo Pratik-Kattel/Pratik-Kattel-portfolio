@@ -2,7 +2,8 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { HiArrowRight, HiDownload } from "react-icons/hi";
+import { HiArrowRight, HiDownload, HiCode, HiSparkles } from "react-icons/hi";
+import { HiBriefcase } from "react-icons/hi2";
 import { FaGithub } from "react-icons/fa";
 import PageTransition from "@/components/PageTransition";
 import TypingText from "@/components/TypingText";
@@ -10,9 +11,39 @@ import AnimatedSection from "@/components/AnimatedSection";
 import HeroSceneWrapper from "@/components/HeroSceneWrapper";
 
 const projects = [
-  { title: "BolChal", desc: "A modern conversational chatbot built with Flutter and powered by the Gemini API.", tags: ["Flutter", "Gemini API"] },
-  { title: "Learn Loop App", desc: "A full-stack learning platform with JWT auth, OTP verification, and CRUD operations.", tags: ["Flutter", "Node.js"] },
-  { title: "GharKhoj App", desc: "A property finder app for Nepal with map integration and search.", tags: ["Flutter", "Google Maps"] },
+  {
+    title: "BolChal",
+    desc: "A modern conversational chatbot built with Flutter and powered by the Gemini API for natural interactions.",
+    tags: ["Flutter", "Gemini API", "Dart", "AI"],
+  },
+  {
+    title: "Learn Loop App",
+    desc: "A full-stack learning platform with JWT auth, OTP verification, and complete CRUD operations.",
+    tags: ["Flutter", "Node.js", "MongoDB", "Express"],
+  },
+  {
+    title: "GharKhoj App",
+    desc: "A comprehensive property finder app for Nepal with interactive Google Maps and location search.",
+    tags: ["Flutter", "Google Maps", "Geolocation"],
+  },
+];
+
+const highlights = [
+  {
+    icon: <HiCode className="w-6 h-6" />,
+    title: "Full Stack Flutter Development",
+    desc: "Building high-performance iOS and Android cross-platform mobile apps with Flutter & Dart, backed by scalable Django and Node.js architectures.",
+  },
+  {
+    icon: <HiBriefcase className="w-6 h-6" />,
+    title: "Chief Administrative Officer",
+    desc: "Executive leadership at Tech Trendo — promoted from Intern to Full Stack Engineer to CAO, orchestrating technical operations and team delivery.",
+  },
+  {
+    icon: <HiSparkles className="w-6 h-6" />,
+    title: "Nepal to Global Delivery",
+    desc: "Based in Kathmandu, Nepal, crafting production-grade software solutions for local enterprises and global remote clients across multiple time zones.",
+  },
 ];
 
 export default function Home() {
@@ -43,7 +74,7 @@ export default function Home() {
               <TypingText />
             </div>
             <p className="text-muted-foreground max-w-md mx-auto lg:mx-0 mb-8 leading-relaxed">
-              Passionate developer from Nepal, building beautiful cross-platform apps with Flutter and robust backends with Node.js.
+              Full Stack Flutter Developer from Nepal & Chief Administrative Officer at Tech Trendo. Building high-velocity cross-platform mobile apps with Flutter and scalable backends with Django and Node.js.
             </p>
             <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
               <Link
@@ -78,7 +109,7 @@ export default function Home() {
               <div className="absolute -inset-4 rounded-full opacity-30 blur-2xl" style={{ background: "linear-gradient(135deg, hsl(190 95% 50%), hsl(260 80% 60%))" }} />
               <img
                 src="/pratik.png"
-                alt="Pratik Kattel"
+                alt="Pratik Kattel — Full Stack Flutter Developer in Nepal"
                 width={280}
                 height={280}
                 className="relative w-56 h-56 sm:w-64 sm:h-64 lg:w-72 lg:h-72 rounded-full object-cover ring-2 ring-primary/30 animate-float"
@@ -88,14 +119,50 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Featured Projects */}
+      {/* Highlights / Strengths */}
       <section className="section-padding">
         <div className="container-narrow mx-auto">
           <AnimatedSection>
-            <div className="flex items-center justify-between mb-10">
-              <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-                Featured <span className="gradient-text">Projects</span>
+            <div className="text-center mb-12">
+              <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-3">
+                Full Stack <span className="gradient-text">Flutter Engineering</span>
               </h2>
+              <p className="text-sm text-muted-foreground max-w-xl mx-auto">
+                Specialized in building end-to-end applications from Kathmandu, Nepal to global production environments.
+              </p>
+            </div>
+          </AnimatedSection>
+          <div className="grid md:grid-cols-3 gap-6">
+            {highlights.map((h, i) => (
+              <AnimatedSection key={h.title} delay={i * 0.1}>
+                <div className="glass gradient-border rounded-xl p-6 text-center hover:-translate-y-1 transition-transform h-full flex flex-col justify-between">
+                  <div>
+                    <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-primary/10 text-primary mb-4">
+                      {h.icon}
+                    </div>
+                    <h3 className="text-lg font-semibold text-foreground mb-2">{h.title}</h3>
+                    <p className="text-sm text-muted-foreground leading-relaxed">{h.desc}</p>
+                  </div>
+                </div>
+              </AnimatedSection>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Projects */}
+      <section className="section-padding pt-0">
+        <div className="container-narrow mx-auto">
+          <AnimatedSection>
+            <div className="flex items-center justify-between mb-10">
+              <div>
+                <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
+                  Featured <span className="gradient-text">Projects</span>
+                </h2>
+                <p className="text-xs sm:text-sm text-muted-foreground mt-1">
+                  Cross-platform mobile applications and full-stack systems.
+                </p>
+              </div>
               <Link href="/projects" className="text-sm text-primary hover:underline flex items-center gap-1">
                 View all <HiArrowRight className="w-3 h-3" />
               </Link>
@@ -107,7 +174,7 @@ export default function Home() {
                 <div className="glass gradient-border rounded-xl p-6 hover:-translate-y-2 transition-transform duration-300">
                   <h3 className="text-lg font-semibold text-foreground mb-2">{p.title}</h3>
                   <p className="text-sm text-muted-foreground mb-4">{p.desc}</p>
-                  <div className="flex gap-2">
+                  <div className="flex flex-wrap gap-2">
                     {p.tags.map((t) => (
                       <span key={t} className="text-xs px-2.5 py-1 rounded-full bg-primary/10 text-primary">{t}</span>
                     ))}

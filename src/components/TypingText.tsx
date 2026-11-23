@@ -3,8 +3,10 @@
 import { useState, useEffect, memo } from "react";
 
 const phrases = [
-  "Flutter Developer",
-  "Node.js Enthusiast",
+  "Full Stack Flutter Developer",
+  "Flutter Developer in Nepal",
+  "Chief Administrative Officer @ Tech Trendo",
+  "Node.js & Django Specialist",
   "Always Learning 🚀",
 ];
 
@@ -38,7 +40,7 @@ const TypingText = memo(() => {
   }, [charIndex, deleting, phraseIndex]);
 
   return (
-    <span className="text-primary">
+    <span className="text-primary font-semibold">
       {phrases[phraseIndex].slice(0, charIndex)}
       <span className="animate-pulse">|</span>
     </span>

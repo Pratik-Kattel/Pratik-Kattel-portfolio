@@ -10,8 +10,10 @@ import ThemeToggle from "@/components/ThemeToggle";
 const navItems = [
   { path: "/", label: "Home" },
   { path: "/about", label: "About" },
+  { path: "/experience", label: "Experience" },
   { path: "/projects", label: "Projects" },
   { path: "/skills", label: "Skills" },
+  { path: "/services", label: "Services" },
   { path: "/contact", label: "Contact" },
 ];
 
@@ -43,7 +45,7 @@ const Navbar = memo(() => {
         <Link href="/" className="flex items-center gap-3 group">
           <img
             src="/pratik.png"
-            alt="Pratik Kattel"
+            alt="Pratik Kattel — Full Stack Flutter Developer in Nepal"
             className="w-8 h-8 sm:w-9 sm:h-9 rounded-full object-cover ring-2 ring-primary/30 group-hover:ring-primary/60 transition-all"
             width={36}
             height={36}
@@ -57,7 +59,7 @@ const Navbar = memo(() => {
             <Link
               key={item.path}
               href={item.path}
-              className={`relative px-4 py-2 text-sm font-medium rounded-lg transition-colors ${
+              className={`relative px-3.5 py-2 text-sm font-medium rounded-lg transition-colors ${
                 pathname === item.path
                   ? "text-primary"
                   : "text-muted-foreground hover:text-foreground"

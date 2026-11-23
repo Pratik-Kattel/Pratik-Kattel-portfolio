@@ -1,46 +1,58 @@
-import type { Metadata } from "next";
+"use client";
+
+import PageTransition from "@/components/PageTransition";
 import AnimatedSection from "@/components/AnimatedSection";
-import ProjectsShowcase from "@/components/ProjectsShowcase";
-import { Sparkles } from "lucide-react";
+import ProjectCard, { type Project } from "@/components/ProjectCard";
 
-export const metadata: Metadata = {
-  title: "Featured Software Projects & Cross-Platform Mobile Apps",
-  description:
-    "Explore projects engineered by Pratik Kattel — including BolChal AI chatbot with Gemini API, LearnLoop platform, GharKhoj property finder, and enterprise dashboards.",
-  keywords: [
-    "Pratik Kattel Projects",
-    "Flutter Apps Portfolio",
-    "Gemini AI Chatbot Flutter",
-    "Full Stack Web Apps",
-    "LearnLoop App",
-    "GharKhoj App",
-    "Mobile App Showcase",
-  ],
-};
+const projects: Project[] = [
+  {
+    title: "BolChal",
+    description: "BolChal is a modern conversational chatbot built using Flutter and powered by the Gemini API. It provides a clean and user-friendly interface for real-time, intelligent, and natural conversations inspired by everyday Nepali communication.",
+    tags: ["Flutter", "Gemini API", "Dart", "AI"],
+    github: "https://github.com/Pratik-Kattel",
+  },
+  {
+    title: "Facebook Clone App",
+    description: "A beginner-friendly full-stack Facebook clone built with Flutter (frontend) and Node.js + Express with MongoDB (backend). Features include user authentication, new user registration, and a UI inspired by the original Facebook app.",
+    tags: ["Flutter", "Node.js", "MongoDB", "Express"],
+    github: "https://github.com/Pratik-Kattel",
+  },
+  {
+    title: "Learn Loop App",
+    description: "LearnLoop is a full-stack learning platform built for students, designed to simplify and enhance their learning journey. Features JWT-based authentication, image uploads, OTP verification via NodeMailer, and full CRUD operations.",
+    tags: ["Flutter", "Node.js", "MongoDB", "JWT"],
+    github: "https://github.com/Pratik-Kattel",
+  },
+  {
+    title: "GharKhoj App",
+    description: "A property finder application for Nepal featuring map integration, advanced search filters, and property listing management.",
+    tags: ["Flutter", "Google Maps", "Geolocation"],
+    github: "https://github.com/Pratik-Kattel",
+  },
+];
 
-export default function ProjectsPage() {
+export default function Projects() {
   return (
-    <div className="section-padding pt-28 sm:pt-32">
-      <div className="container-narrow mx-auto space-y-12">
-        <AnimatedSection>
-          <div className="text-center max-w-2xl mx-auto">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20 mb-3">
-              <Sparkles className="w-3.5 h-3.5" />
-              Production & Open Source Work
+    <PageTransition>
+      <section className="section-padding pt-28">
+        <div className="container-narrow mx-auto">
+          <AnimatedSection>
+            <div className="text-center mb-12">
+              <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+                My <span className="gradient-text">Projects</span>
+              </h1>
+              <p className="text-muted-foreground max-w-xl mx-auto">
+                A selection of projects I've built, ranging from AI chatbots to property finder apps.
+              </p>
             </div>
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-foreground mb-4">
-              Featured <span className="gradient-text">Projects</span>
-            </h1>
-            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-              A curated catalog of cross-platform mobile apps, backend APIs, and enterprise coordination platforms.
-            </p>
+          </AnimatedSection>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {projects.map((project, i) => (
+              <ProjectCard key={project.title} project={project} index={i} />
+            ))}
           </div>
-        </AnimatedSection>
-
-        <AnimatedSection>
-          <ProjectsShowcase />
-        </AnimatedSection>
-      </div>
-    </div>
+        </div>
+      </section>
+    </PageTransition>
   );
 }

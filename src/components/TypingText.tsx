@@ -3,11 +3,9 @@
 import { useState, useEffect, memo } from "react";
 
 const phrases = [
-  "Chief Administrative Officer @ Tech Trendo",
-  "Full Stack Engineer",
-  "Flutter & Dart Specialist",
-  "Django & Node.js Backend Architect",
-  "Available for High-Impact Roles 🚀",
+  "Flutter Developer",
+  "Node.js Enthusiast",
+  "Always Learning 🚀",
 ];
 
 const TypingText = memo(() => {
@@ -23,7 +21,7 @@ const TypingText = memo(() => {
           if (charIndex < current.length) {
             setCharIndex((c) => c + 1);
           } else {
-            setTimeout(() => setDeleting(true), 1600);
+            setTimeout(() => setDeleting(true), 1500);
           }
         } else {
           if (charIndex > 0) {
@@ -34,13 +32,13 @@ const TypingText = memo(() => {
           }
         }
       },
-      deleting ? 35 : 70
+      deleting ? 40 : 80
     );
     return () => clearTimeout(timeout);
   }, [charIndex, deleting, phraseIndex]);
 
   return (
-    <span className="text-primary font-semibold">
+    <span className="text-primary">
       {phrases[phraseIndex].slice(0, charIndex)}
       <span className="animate-pulse">|</span>
     </span>

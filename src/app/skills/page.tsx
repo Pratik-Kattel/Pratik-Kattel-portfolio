@@ -1,83 +1,47 @@
-import type { Metadata } from "next";
+"use client";
+
+import PageTransition from "@/components/PageTransition";
 import AnimatedSection from "@/components/AnimatedSection";
 import SkillCard from "@/components/SkillCard";
-import RecruiterMatchTool from "@/components/RecruiterMatchTool";
-import { SKILL_CATEGORIES } from "@/data/portfolioData";
-import { Cpu, CheckCircle } from "lucide-react";
+import {
+  SiFlutter, SiDart, SiNodedotjs, SiTypescript, SiJavascript,
+  SiMongodb, SiGit, SiDocker, SiPostgresql,
+} from "react-icons/si";
 
-export const metadata: Metadata = {
-  title: "Technical Skills Matrix & Executive Competencies",
-  description:
-    "Comprehensive skills overview of Pratik Kattel — Flutter, Dart, Django, Python, Node.js, Next.js, PostgreSQL, MongoDB, REST APIs, and Chief Administrative Officer leadership.",
-  keywords: [
-    "Pratik Kattel Skills",
-    "Flutter Skills",
-    "Dart Programming",
-    "Django Python Developer",
-    "Node.js Backend",
-    "PostgreSQL",
-    "Mobile Architecture",
-    "Technical Operations CAO",
-  ],
-};
+const skills = [
+  { name: "Flutter", level: 90, icon: <SiFlutter /> },
+  { name: "Dart", level: 88, icon: <SiDart /> },
+  { name: "Node.js", level: 82, icon: <SiNodedotjs /> },
+  { name: "TypeScript", level: 78, icon: <SiTypescript /> },
+  { name: "JavaScript", level: 85, icon: <SiJavascript /> },
+  { name: "MongoDB", level: 72, icon: <SiMongodb /> },
+  { name: "PostgreSQL", level: 68, icon: <SiPostgresql /> },
+  { name: "Git", level: 85, icon: <SiGit /> },
+  { name: "Docker", level: 60, icon: <SiDocker /> },
+];
 
-export default function SkillsPage() {
+export default function Skills() {
   return (
-    <div className="section-padding pt-28 sm:pt-32">
-      <div className="container-narrow mx-auto space-y-16">
-        {/* Header */}
-        <AnimatedSection>
-          <div className="text-center max-w-3xl mx-auto">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20 mb-3">
-              <Cpu className="w-3.5 h-3.5" />
-              Technical Stack & Governance
+    <PageTransition>
+      <section className="section-padding pt-28">
+        <div className="container-narrow mx-auto">
+          <AnimatedSection>
+            <div className="text-center mb-12">
+              <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+                Skills & <span className="gradient-text">Technologies</span>
+              </h1>
+              <p className="text-muted-foreground max-w-xl mx-auto">
+                Technologies I work with daily to build amazing applications.
+              </p>
             </div>
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-foreground mb-4">
-              Skills & <span className="gradient-text">Technologies</span>
-            </h1>
-            <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-              Specialized tools, programming languages, backend frameworks, and executive methodologies applied across production applications and corporate operations.
-            </p>
+          </AnimatedSection>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+            {skills.map((skill, i) => (
+              <SkillCard key={skill.name} {...skill} index={i} />
+            ))}
           </div>
-        </AnimatedSection>
-
-        {/* Interactive Recruiter Matcher */}
-        <AnimatedSection>
-          <RecruiterMatchTool />
-        </AnimatedSection>
-
-        {/* Skills by Category */}
-        <div className="space-y-12">
-          {SKILL_CATEGORIES.map((cat, catIdx) => (
-            <AnimatedSection key={cat.title} delay={catIdx * 0.08}>
-              <div className="space-y-4">
-                <div className="border-b border-border/60 pb-3">
-                  <h2 className="text-xl sm:text-2xl font-bold text-foreground flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-primary" />
-                    {cat.title}
-                  </h2>
-                  <p className="text-xs sm:text-sm text-muted-foreground mt-0.5">
-                    {cat.description}
-                  </p>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                  {cat.skills.map((skill, skillIdx) => (
-                    <SkillCard
-                      key={skill.name}
-                      name={skill.name}
-                      level={skill.level}
-                      highlight={skill.highlight}
-                      yearsOrProjects={skill.yearsOrProjects}
-                      index={skillIdx}
-                    />
-                  ))}
-                </div>
-              </div>
-            </AnimatedSection>
-          ))}
         </div>
-      </div>
-    </div>
+      </section>
+    </PageTransition>
   );
 }

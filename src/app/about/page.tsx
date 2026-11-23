@@ -1,221 +1,170 @@
-import type { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
-import { HiDownload, HiAcademicCap, HiCode, HiLightBulb, HiBriefcase } from "react-icons/hi";
-import { ArrowRight, UserCheck, Compass, Heart } from "lucide-react";
-import AnimatedSection from "@/components/AnimatedSection";
-import ExperienceTimeline from "@/components/ExperienceTimeline";
-import { PERSONAL_INFO } from "@/data/portfolioData";
+"use client";
 
-export const metadata: Metadata = {
-  title: "About Pratik Kattel — Background, Leadership & Philosophy",
-  description:
-    "Learn more about Pratik Kattel — Chief Administrative Officer at Tech Trendo and Full Stack Engineer from Nepal. Discover his programming journey, leadership philosophy, and vision.",
-  keywords: [
-    "About Pratik Kattel",
-    "Pratik Kattel Nepal",
-    "Chief Administrative Officer Profile",
-    "Flutter Engineer Story",
-  ],
-};
+import PageTransition from "@/components/PageTransition";
+import AnimatedSection from "@/components/AnimatedSection";
+import { motion } from "framer-motion";
+import { HiDownload, HiAcademicCap, HiCode, HiLightBulb } from "react-icons/hi";
+import { HiBriefcase } from "react-icons/hi2";
 
 const timeline = [
-  {
-    year: "2023",
-    title: "First Lines of Code",
-    desc: "Took the first steps into the programming universe, building foundational literacy in logic, web basics, and software design.",
-  },
-  {
-    year: "2024",
-    title: "Dedicated Problem Solving",
-    desc: "Shifted into rigorous daily development — exploring full-stack web technologies, algorithms, and database systems.",
-  },
-  {
-    year: "2025",
-    title: "Discovered Flutter & Mobile Engineering",
-    desc: "Fell in love with cross-platform mobile engineering with Flutter and Dart, building real-world fluid applications.",
-  },
-  {
-    year: "2026",
-    title: "Tech Trendo & Rapid Elevation to CAO",
-    desc: "Joined Tech Trendo as a Flutter Developer Intern, promoted to Full Stack Engineer (Flutter & Django), and rapidly elevated to Chief Administrative Officer (CAO) to lead operations and engineering governance.",
-  },
+  { year: "2023", title: "First Lines of Code", desc: "Took the first step into the world of programming, exploring the fundamentals and sparking a lasting curiosity." },
+  { year: "2024", title: "Got Serious About Development", desc: "Shifted from casual learning to dedicated practice — diving deeper into problem-solving and building real skills." },
+  { year: "2025", title: "Discovered Flutter", desc: "Found the perfect framework for building beautiful cross-platform apps and committed to mastering it." },
+  { year: "2026", title: "Building & Shipping Projects", desc: "Turning ideas into real applications — from AI chatbots to full-stack platforms — and continuing to grow every day." },
 ];
 
 const goals = [
+  { icon: <HiCode className="w-6 h-6" />, title: "Full-Stack Mastery", desc: "Become proficient in advanced architectures and system design." },
+  { icon: <HiAcademicCap className="w-6 h-6" />, title: "Continuous Learning", desc: "Stay updated with emerging technologies and best practices." },
+  { icon: <HiLightBulb className="w-6 h-6" />, title: "Impactful Products", desc: "Build products that solve real problems for people in Nepal and beyond." },
+];
+
+const experience = [
   {
-    icon: <HiCode className="w-6 h-6" />,
-    title: "Full-Stack Excellence",
-    desc: "Building clean, resilient, self-healing architectures across mobile apps, backend microservices, and modern web frameworks.",
+    role: "Chief Administrative Officer",
+    company: "Tech Trendo",
+    period: "Oct 2026 — Present · 2 mos",
+    desc: "Promoted from Full Stack Engineer to CAO, taking on broader leadership responsibilities in administration, operations, and organizational coordination.",
+    tags: ["Leadership", "Operations", "Coordination", "Present"],
   },
   {
-    icon: <HiAcademicCap className="w-6 h-6" />,
-    title: "Executive & Team Leadership",
-    desc: "Empowering engineering teams, streamlining operational coordination, and fostering high velocity delivery culture.",
+    role: "Full Stack Engineer",
+    company: "Tech Trendo",
+    period: "Sep 2026 — Oct 2026 · 2 mos",
+    desc: "Developed and maintained full-stack applications, APIs, databases, and user interfaces.",
+    tags: ["Flutter", "Django", "Python", "Node.js", "PostgreSQL"],
   },
   {
-    icon: <HiLightBulb className="w-6 h-6" />,
-    title: "Global Impact from Nepal",
-    desc: "Developing software solutions that solve genuine user problems locally in Nepal and globally across borders.",
+    role: "Flutter Developer",
+    company: "Tech Trendo",
+    period: "Jun 2026 — Sep 2026 · 4 mos",
+    desc: "Mobile Application Development",
+    tags: ["Mobile Application Development", "Flutter", "Dart", "Git"],
   },
 ];
 
-export default function AboutPage() {
+export default function About() {
   return (
-    <div className="section-padding pt-28 sm:pt-32">
-      <div className="container-narrow mx-auto space-y-16">
-        {/* Header Bio */}
-        <AnimatedSection>
-          <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-14">
-            <div className="relative flex-shrink-0">
-              <div
-                className="absolute -inset-4 rounded-3xl opacity-30 blur-2xl"
-                style={{
-                  background:
-                    "linear-gradient(135deg, hsl(190 95% 50%), hsl(260 80% 60%))",
-                }}
-              />
-              <div className="relative w-60 h-60 sm:w-72 sm:h-72 rounded-3xl overflow-hidden ring-2 ring-primary/30 p-1 bg-background/50">
-                <Image
-                  src="/images/pratik.png"
+    <PageTransition>
+      <section className="section-padding pt-28">
+        <div className="container-narrow mx-auto">
+          {/* Header */}
+          <div className="flex flex-col lg:flex-row items-center gap-10 mb-20">
+            <AnimatedSection>
+              <motion.div whileHover={{ scale: 1.03 }} className="relative flex-shrink-0">
+                <div className="absolute -inset-3 rounded-2xl opacity-20 blur-xl" style={{ background: "linear-gradient(135deg, hsl(190 95% 50%), hsl(260 80% 60%))" }} />
+                <img
+                  src="/pratik.png"
                   alt="Pratik Kattel"
-                  fill
-                  sizes="(max-width: 640px) 240px, 288px"
-                  priority
-                  className="object-cover rounded-3xl"
+                  loading="lazy"
+                  width={300}
+                  height={300}
+                  className="relative w-56 h-56 sm:w-72 sm:h-72 rounded-2xl object-cover ring-2 ring-primary/20"
                 />
-              </div>
-            </div>
-
-            <div className="space-y-4 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20">
-                <UserCheck className="w-3.5 h-3.5" />
-                Meet Pratik Kattel
-              </div>
-              <h1 className="text-3xl sm:text-5xl font-extrabold text-foreground">
-                About <span className="gradient-text">Me</span>
-              </h1>
-              <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                I'm <strong className="text-foreground">Pratik Kattel</strong>, a software engineer and executive leader based in Kathmandu, Nepal. Currently serving as the <strong className="text-foreground">Chief Administrative Officer (CAO)</strong> at <span className="text-primary font-semibold">Tech Trendo</span>, I blend deep hands-on technical craftsmanship with administrative governance.
-              </p>
-              <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                My technical heartbeat lies in <strong className="text-foreground">Flutter</strong> for native-speed cross-platform mobile apps, and robust backends powered by <strong className="text-foreground">Django & Node.js</strong>. My operational mindset ensures projects don't just stay in code repositories — they launch, scale, and deliver business value.
-              </p>
-
-              <div className="flex flex-wrap gap-3 justify-center lg:justify-start pt-2">
+              </motion.div>
+            </AnimatedSection>
+            <AnimatedSection delay={0.15}>
+              <div>
+                <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+                  About <span className="gradient-text">Me</span>
+                </h1>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  I'm Pratik Kattel, a passionate software developer from Nepal specializing in Flutter and Node.js.
+                  I love building cross-platform mobile apps that are beautiful, performant, and user-friendly.
+                </p>
+                <p className="text-muted-foreground leading-relaxed mb-6">
+                  When I'm not coding, I'm exploring new technologies, contributing to open source, or hiking in the beautiful mountains of Nepal.
+                </p>
                 <a
-                  href={PERSONAL_INFO.cvUrl}
+                  href="/cv/Pratik_Kattel_CV.pdf"
                   download
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-xs sm:text-sm bg-primary text-primary-foreground hover:opacity-90 transition-all glow-sm"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg font-medium text-sm bg-primary text-primary-foreground hover:opacity-90 transition-opacity"
                 >
-                  <HiDownload className="w-4 h-4" /> Download Resume
+                  <HiDownload className="w-4 h-4" /> Download CV
                 </a>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-medium text-xs sm:text-sm glass border-border hover:border-primary/50 text-foreground transition-all"
-                >
-                  Get In Touch
-                </Link>
               </div>
-            </div>
+            </AnimatedSection>
           </div>
-        </AnimatedSection>
 
-        {/* Journey Timeline */}
-        <AnimatedSection>
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-foreground mb-2">
+          {/* Timeline */}
+          <AnimatedSection>
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 text-center">
               My <span className="gradient-text">Journey</span>
             </h2>
-            <p className="text-xs sm:text-sm text-muted-foreground">
-              From writing foundational code to executive leadership in 2026.
-            </p>
-          </div>
-
-          <div className="relative max-w-2xl mx-auto">
-            <div className="absolute left-4 sm:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary via-cyan-400 to-border" />
-
-            <div className="space-y-8">
-              {timeline.map((item, i) => (
-                <div
-                  key={item.year}
-                  className={`relative flex items-start gap-6 ${
-                    i % 2 === 0 ? "sm:flex-row" : "sm:flex-row-reverse"
-                  }`}
-                >
-                  <div className="absolute left-4 sm:left-1/2 w-3.5 h-3.5 rounded-full bg-primary -translate-x-1.5 mt-1.5 ring-4 ring-background shadow-[0_0_10px_hsl(var(--primary))]" />
-                  <div
-                    className={`ml-10 sm:ml-0 sm:w-1/2 ${
-                      i % 2 === 0 ? "sm:pr-10 sm:text-right" : "sm:pl-10"
-                    }`}
-                  >
-                    <span className="text-xs font-bold text-primary font-mono block mb-0.5">
-                      {item.year}
-                    </span>
-                    <h3 className="text-base font-bold text-foreground mb-1">
-                      {item.title}
-                    </h3>
-                    <p className="text-xs text-muted-foreground leading-relaxed">
-                      {item.desc}
-                    </p>
+          </AnimatedSection>
+          <div className="relative max-w-2xl mx-auto mb-20">
+            <div className="absolute left-4 sm:left-1/2 top-0 bottom-0 w-px bg-border" />
+            {timeline.map((item, i) => (
+              <AnimatedSection key={item.year} delay={i * 0.1}>
+                <div className={`relative flex items-start gap-6 mb-10 ${i % 2 === 0 ? "sm:flex-row" : "sm:flex-row-reverse"}`}>
+                  <div className="absolute left-4 sm:left-1/2 w-3 h-3 rounded-full bg-primary -translate-x-1.5 mt-1.5 ring-4 ring-background" />
+                  <div className={`ml-10 sm:ml-0 sm:w-1/2 ${i % 2 === 0 ? "sm:pr-10 sm:text-right" : "sm:pl-10"}`}>
+                    <span className="text-xs font-semibold text-primary">{item.year}</span>
+                    <h3 className="text-lg font-semibold text-foreground">{item.title}</h3>
+                    <p className="text-sm text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>
-              ))}
-            </div>
-          </div>
-        </AnimatedSection>
-
-        {/* Career Goals */}
-        <AnimatedSection>
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-foreground mb-2">
-              Core Principles & <span className="gradient-text">Goals</span>
-            </h2>
-            <p className="text-xs sm:text-sm text-muted-foreground">
-              What drives my commitment to code, team culture, and operations.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {goals.map((g) => (
-              <div
-                key={g.title}
-                className="glass gradient-border rounded-xl p-6 text-center hover:-translate-y-1 transition-all"
-              >
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-primary/10 text-primary mb-4">
-                  {g.icon}
-                </div>
-                <h3 className="text-base font-bold text-foreground mb-2">{g.title}</h3>
-                <p className="text-xs text-muted-foreground leading-relaxed">{g.desc}</p>
-              </div>
+              </AnimatedSection>
             ))}
           </div>
-        </AnimatedSection>
 
-        {/* Experience Preview */}
-        <AnimatedSection>
-          <div className="border-t border-border/60 pt-12">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
-              <div>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-foreground">
-                  Current Role: <span className="gradient-text">Tech Trendo</span>
-                </h2>
-                <p className="text-xs sm:text-sm text-muted-foreground mt-0.5">
-                  Promoted from Intern to Full Stack Engineer to Chief Administrative Officer.
-                </p>
-              </div>
-              <Link
-                href="/experience"
-                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-primary hover:underline"
-              >
-                Explore Full Experience Page <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
-
-            <ExperienceTimeline compact />
+          {/* Goals */}
+          <AnimatedSection>
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 text-center">
+              Career <span className="gradient-text">Goals</span>
+            </h2>
+          </AnimatedSection>
+          <div className="grid md:grid-cols-3 gap-6">
+            {goals.map((g, i) => (
+              <AnimatedSection key={g.title} delay={i * 0.1}>
+                <div className="glass gradient-border rounded-xl p-6 text-center hover:-translate-y-1 transition-transform">
+                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-primary/10 text-primary mb-4">
+                    {g.icon}
+                  </div>
+                  <h3 className="text-lg font-semibold text-foreground mb-2">{g.title}</h3>
+                  <p className="text-sm text-muted-foreground">{g.desc}</p>
+                </div>
+              </AnimatedSection>
+            ))}
           </div>
-        </AnimatedSection>
-      </div>
-    </div>
+
+          {/* Work Experience */}
+          <AnimatedSection>
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 mt-20 text-center">
+              Work <span className="gradient-text">Experience</span>
+            </h2>
+          </AnimatedSection>
+          <div className="max-w-3xl mx-auto space-y-6">
+            {experience.map((exp, i) => (
+              <AnimatedSection key={exp.role + exp.period} delay={i * 0.1}>
+                <motion.div
+                  whileHover={{ y: -4 }}
+                  className="glass gradient-border rounded-xl p-6 sm:p-8 flex flex-col sm:flex-row gap-5"
+                >
+                  <div className="flex-shrink-0">
+                    <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-primary/10 text-primary">
+                      <HiBriefcase className="w-7 h-7" />
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <div className="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+                      <h3 className="text-lg font-semibold text-foreground">{exp.role}</h3>
+                      <span className="text-xs font-semibold text-primary">{exp.period}</span>
+                    </div>
+                    <p className="text-sm font-medium gradient-text mb-3">{exp.company}</p>
+                    <p className="text-sm text-muted-foreground leading-relaxed mb-4">{exp.desc}</p>
+                    <div className="flex flex-wrap gap-2">
+                      {exp.tags.map((t) => (
+                        <span key={t} className="text-xs px-2.5 py-1 rounded-full bg-primary/10 text-primary">{t}</span>
+                      ))}
+                    </div>
+                  </div>
+                </motion.div>
+              </AnimatedSection>
+            ))}
+          </div>
+        </div>
+      </section>
+    </PageTransition>
   );
 }

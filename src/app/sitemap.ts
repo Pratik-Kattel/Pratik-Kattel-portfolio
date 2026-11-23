@@ -12,16 +12,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/experience`,
+      url: `${baseUrl}/about`,
       lastModified,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/jobs`,
-      lastModified,
-      changeFrequency: "daily",
-      priority: 0.95,
+      changeFrequency: "monthly",
+      priority: 0.9,
     },
     {
       url: `${baseUrl}/projects`,
@@ -33,18 +27,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/skills`,
       lastModified,
       changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/resume`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/about`,
-      lastModified,
-      changeFrequency: "monthly",
       priority: 0.8,
     },
     {

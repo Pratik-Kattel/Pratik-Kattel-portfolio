@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { HiArrowRight, HiDownload, HiCode, HiSparkles } from "react-icons/hi";
+import { HiArrowRight, HiDownload, HiCode, HiGlobeAlt } from "react-icons/hi";
 import { HiBriefcase } from "react-icons/hi2";
 import { FaGithub } from "react-icons/fa";
 import PageTransition from "@/components/PageTransition";
@@ -40,7 +40,7 @@ const highlights = [
     desc: "Experienced across the complete software development lifecycle — from mobile UI and backend architecture to sprint execution and cross-team coordination.",
   },
   {
-    icon: <HiSparkles className="w-6 h-6" />,
+    icon: <HiGlobeAlt className="w-6 h-6" />,
     title: "Remote & Global Delivery",
     desc: "Based in Itahari, Nepal, crafting production-grade software solutions for clients and teams across multiple time zones.",
   },

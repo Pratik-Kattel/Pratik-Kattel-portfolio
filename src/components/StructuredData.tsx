@@ -25,8 +25,8 @@ export default function StructuredData() {
     telephone: "+9779827388429",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Kathmandu",
-      addressRegion: "Bagmati",
+      addressLocality: "Itahari",
+      addressRegion: "Koshi",
       addressCountry: "Nepal"
     },
     sameAs: [

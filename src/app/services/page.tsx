@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     q: "Are you available for full-time roles, contracts, and remote work?",
-    a: "Yes. I am based in Kathmandu, Nepal and collaborate seamlessly with international teams across time zones (US, Europe, Asia). I am available for full-time remote engineering positions, high-impact contracts, and consultative roles.",
+    a: "Yes. I am based in Itahari, Nepal and collaborate seamlessly with international teams across time zones (US, Europe, Asia). I am available for full-time remote engineering positions, high-impact contracts, and consultative roles.",
   },
   {
     q: "What makes your Flutter mobile development stand out?",
@@ -144,15 +144,15 @@ export default function ServicesPage() {
             ))}
           </div>
 
-          {/* FAQ Section */}
+          {/* Working With Me / Q&A Section */}
           <AnimatedSection>
             <div className="max-w-3xl mx-auto mb-20">
               <div className="text-center mb-10">
                 <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-3">
-                  Frequently Asked <span className="gradient-text">Questions</span>
+                  Working With <span className="gradient-text">Me</span>
                 </h2>
                 <p className="text-sm text-muted-foreground">
-                  Everything you need to know about hiring a Full Stack Flutter Developer in Nepal.
+                  Key details on full-stack workflow, project delivery, and remote collaboration.
                 </p>
               </div>
 

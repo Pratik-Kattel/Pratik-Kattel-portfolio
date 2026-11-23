@@ -36,13 +36,13 @@ const highlights = [
   },
   {
     icon: <HiBriefcase className="w-6 h-6" />,
-    title: "Chief Administrative Officer",
-    desc: "Executive leadership at Tech Trendo — promoted from Intern to Full Stack Engineer to CAO, orchestrating technical operations and team delivery.",
+    title: "Technical Leadership & Ops",
+    desc: "Experienced across the complete software development lifecycle — from mobile UI and backend architecture to sprint execution and cross-team coordination.",
   },
   {
     icon: <HiSparkles className="w-6 h-6" />,
-    title: "Nepal to Global Delivery",
-    desc: "Based in Kathmandu, Nepal, crafting production-grade software solutions for local enterprises and global remote clients across multiple time zones.",
+    title: "Remote & Global Delivery",
+    desc: "Based in Itahari, Nepal, crafting production-grade software solutions for clients and teams across multiple time zones.",
   },
 ];
 
@@ -74,7 +74,7 @@ export default function Home() {
               <TypingText />
             </div>
             <p className="text-muted-foreground max-w-md mx-auto lg:mx-0 mb-8 leading-relaxed">
-              Full Stack Flutter Developer from Nepal & Chief Administrative Officer at Tech Trendo. Building high-velocity cross-platform mobile apps with Flutter and scalable backends with Django and Node.js.
+              Full Stack Flutter Developer from Itahari, Nepal, building high-velocity cross-platform mobile apps with Flutter and scalable backends with Django and Node.js.
             </p>
             <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
               <Link
@@ -128,7 +128,7 @@ export default function Home() {
                 Full Stack <span className="gradient-text">Flutter Engineering</span>
               </h2>
               <p className="text-sm text-muted-foreground max-w-xl mx-auto">
-                Specialized in building end-to-end applications from Kathmandu, Nepal to global production environments.
+                Specialized in building end-to-end applications from Itahari, Nepal to global production environments.
               </p>
             </div>
           </AnimatedSection>

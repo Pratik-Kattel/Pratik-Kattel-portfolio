@@ -5,19 +5,24 @@ import AnimatedSection from "@/components/AnimatedSection";
 import SkillCard from "@/components/SkillCard";
 import {
   SiFlutter, SiDart, SiNodedotjs, SiTypescript, SiJavascript,
-  SiMongodb, SiGit, SiDocker, SiPostgresql,
+  SiMongodb, SiGit, SiDocker, SiPostgresql, SiPython, SiDjango, SiMysql,
 } from "react-icons/si";
+import { FaJava } from "react-icons/fa";
 
 const skills = [
-  { name: "Flutter", level: 90, icon: <SiFlutter /> },
-  { name: "Dart", level: 88, icon: <SiDart /> },
-  { name: "Node.js", level: 82, icon: <SiNodedotjs /> },
-  { name: "TypeScript", level: 78, icon: <SiTypescript /> },
-  { name: "JavaScript", level: 85, icon: <SiJavascript /> },
-  { name: "MongoDB", level: 72, icon: <SiMongodb /> },
-  { name: "PostgreSQL", level: 68, icon: <SiPostgresql /> },
-  { name: "Git", level: 85, icon: <SiGit /> },
-  { name: "Docker", level: 60, icon: <SiDocker /> },
+  { name: "Flutter", level: 92, icon: <SiFlutter /> },
+  { name: "Dart", level: 90, icon: <SiDart /> },
+  { name: "Django", level: 85, icon: <SiDjango /> },
+  { name: "Python", level: 86, icon: <SiPython /> },
+  { name: "Node.js", level: 84, icon: <SiNodedotjs /> },
+  { name: "TypeScript", level: 80, icon: <SiTypescript /> },
+  { name: "JavaScript", level: 88, icon: <SiJavascript /> },
+  { name: "PostgreSQL", level: 75, icon: <SiPostgresql /> },
+  { name: "MongoDB", level: 78, icon: <SiMongodb /> },
+  { name: "MySQL", level: 75, icon: <SiMysql /> },
+  { name: "Java", level: 70, icon: <FaJava /> },
+  { name: "Git", level: 88, icon: <SiGit /> },
+  { name: "Docker", level: 65, icon: <SiDocker /> },
 ];
 
 export default function Skills() {
@@ -31,7 +36,7 @@ export default function Skills() {
                 Skills & <span className="gradient-text">Technologies</span>
               </h1>
               <p className="text-muted-foreground max-w-xl mx-auto">
-                Technologies I work with daily to build amazing applications.
+                Languages, frameworks, databases, and developer tools from my updated CV.
               </p>
             </div>
           </AnimatedSection>

@@ -19,27 +19,42 @@ const goals = [
   { icon: <HiLightBulb className="w-6 h-6" />, title: "Impactful Products", desc: "Build products that solve real problems for people in Nepal and beyond." },
 ];
 
+const education = [
+  {
+    degree: "BSc (Hons) Computing",
+    institution: "Itahari International College",
+    period: "Expected 2027",
+    desc: "Focusing on software engineering, distributed systems, database architectures, and full-stack application development.",
+  },
+  {
+    degree: "+2 Management",
+    institution: "Vishwa Adarsha School",
+    period: "2024",
+    desc: "Completed higher secondary education in management.",
+  },
+];
+
 const experience = [
   {
     role: "Chief Administrative Officer",
     company: "Tech Trendo",
-    period: "Oct 2026 — Present · 2 mos",
-    desc: "Promoted from Full Stack Engineer to CAO, taking on broader leadership responsibilities in administration, operations, and organizational coordination.",
+    period: "Oct 2026 — Present",
+    desc: "Handle technical administration and operations, coordinate between cross-functional teams, connect engineering work with client deadlines and company goals, and oversee sprint planning, testing, and delivery.",
     tags: ["Leadership", "Operations", "Coordination", "Present"],
   },
   {
     role: "Full Stack Engineer",
     company: "Tech Trendo",
-    period: "Sep 2026 — Oct 2026 · 2 mos",
-    desc: "Developed and maintained full-stack applications, APIs, databases, and user interfaces.",
-    tags: ["Flutter", "Django", "Python", "Node.js", "PostgreSQL"],
+    period: "Sep 2026 — Oct 2026",
+    desc: "Built web and mobile applications using Flutter, Django and Node.js. Designed REST APIs, PostgreSQL and MongoDB databases, and login systems. Built user interfaces and connected third-party services.",
+    tags: ["Flutter", "Django", "Python", "Node.js", "PostgreSQL", "MongoDB"],
   },
   {
     role: "Flutter Developer",
     company: "Tech Trendo",
-    period: "Jun 2026 — Sep 2026 · 4 mos",
-    desc: "Mobile Application Development",
-    tags: ["Mobile Application Development", "Flutter", "Dart", "Git"],
+    period: "Jun 2026 — Sep 2026",
+    desc: "Built Android and iOS apps with Flutter and Dart. Worked on state management, animations, local caching and API integration. Promoted to Full Stack Engineer after this role.",
+    tags: ["Flutter", "Dart", "Mobile App Development", "Git"],
   },
 ];
 
@@ -69,11 +84,11 @@ export default function About() {
                   About <span className="gradient-text">Me</span>
                 </h1>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  I'm Pratik Kattel, a passionate software developer from Nepal specializing in Flutter and Node.js.
-                  I love building cross-platform mobile apps that are beautiful, performant, and user-friendly.
+                  I am a Flutter developer based in Sundarharaincha-Morang / Itahari, Nepal, who also builds backends in Django and Node.js.
+                  I work at Tech Trendo, where I started as a Flutter developer and became Chief Administrative Officer. I am finishing my BSc (Hons) in Computing at Itahari International College.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  When I'm not coding, I'm exploring new technologies, contributing to open source, or hiking in the beautiful mountains of Nepal.
+                  Passionate about building cross-platform mobile apps that are fast, clean, and reliable, and connecting engineering with business vision.
                 </p>
                 <a
                   href="/cv/Pratik_Kattel_CV.pdf"
@@ -108,16 +123,47 @@ export default function About() {
             ))}
           </div>
 
+          {/* Education Section */}
+          <AnimatedSection>
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 text-center">
+              <span className="gradient-text">Education</span>
+            </h2>
+          </AnimatedSection>
+          <div className="max-w-3xl mx-auto space-y-6 mb-20">
+            {education.map((edu, i) => (
+              <AnimatedSection key={edu.degree} delay={i * 0.1}>
+                <motion.div
+                  whileHover={{ y: -4 }}
+                  className="glass gradient-border rounded-xl p-6 sm:p-8 flex flex-col sm:flex-row gap-5"
+                >
+                  <div className="flex-shrink-0">
+                    <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-primary/10 text-primary">
+                      <HiAcademicCap className="w-7 h-7" />
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <div className="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+                      <h3 className="text-lg font-semibold text-foreground">{edu.degree}</h3>
+                      <span className="text-xs font-semibold text-primary">{edu.period}</span>
+                    </div>
+                    <p className="text-sm font-medium gradient-text mb-2">{edu.institution}</p>
+                    <p className="text-sm text-muted-foreground leading-relaxed">{edu.desc}</p>
+                  </div>
+                </motion.div>
+              </AnimatedSection>
+            ))}
+          </div>
+
           {/* Goals */}
           <AnimatedSection>
             <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 text-center">
               Career <span className="gradient-text">Goals</span>
             </h2>
           </AnimatedSection>
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-3 gap-6 mb-20">
             {goals.map((g, i) => (
               <AnimatedSection key={g.title} delay={i * 0.1}>
-                <div className="glass gradient-border rounded-xl p-6 text-center hover:-translate-y-1 transition-transform">
+                <div className="glass gradient-border rounded-xl p-6 text-center hover:-translate-y-1 transition-transform h-full">
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-primary/10 text-primary mb-4">
                     {g.icon}
                   </div>
@@ -130,7 +176,7 @@ export default function About() {
 
           {/* Work Experience */}
           <AnimatedSection>
-            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 mt-20 text-center">
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-10 text-center">
               Work <span className="gradient-text">Experience</span>
             </h2>
           </AnimatedSection>

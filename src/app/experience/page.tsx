@@ -79,8 +79,12 @@ export default function ExperiencePage() {
                   className="glass gradient-border rounded-xl p-6 sm:p-8 flex flex-col sm:flex-row gap-5"
                 >
                   <div className="flex-shrink-0">
-                    <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-primary/10 text-primary">
-                      <HiBriefcase className="w-7 h-7" />
+                    <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-card/80 border border-border/80 overflow-hidden p-1.5 shadow-sm">
+                      <img
+                        src="/images/techtrendo_logo.png"
+                        alt="Tech Trendo"
+                        className="w-full h-full object-contain"
+                      />
                     </div>
                   </div>
                   <div className="flex-1">

@@ -67,22 +67,22 @@ const experience = [
     role: "Chief Administrative Officer",
     company: "Tech Trendo",
     period: "Oct 2026 — Present",
-    desc: "Handle technical administration and operations, coordinate between cross-functional teams, connect engineering work with client deadlines and company goals, and oversee sprint planning, testing, and delivery.",
+    desc: "Promoted from Full Stack Engineer to CAO, taking on broader leadership responsibilities in administration, operations, and organizational coordination.",
     tags: ["Leadership", "Operations", "Coordination", "Present"],
   },
   {
     role: "Full Stack Engineer",
     company: "Tech Trendo",
     period: "Sep 2026 — Oct 2026",
-    desc: "Built web and mobile applications using Flutter, Django and Node.js. Designed REST APIs, PostgreSQL and MongoDB databases, and login systems. Built user interfaces and connected third-party services.",
+    desc: "Developed and maintained full-stack applications, APIs, databases, and user interfaces.",
     tags: ["Flutter", "Django", "Python", "Node.js", "PostgreSQL", "MongoDB"],
   },
   {
     role: "Flutter Developer",
     company: "Tech Trendo",
     period: "Jun 2026 — Sep 2026",
-    desc: "Built Android and iOS apps with Flutter and Dart. Worked on state management, animations, local caching and API integration. Promoted to Full Stack Engineer after this role.",
-    tags: ["Flutter", "Dart", "Mobile App Development", "Git"],
+    desc: "Mobile Application Development with Flutter and Dart — built responsive mobile interfaces, API integrations, and local caching. Promoted to Full Stack Engineer after this role.",
+    tags: ["Mobile Application Development", "Flutter", "Dart", "Git"],
   },
 ];
 
@@ -272,8 +272,12 @@ export default function About() {
                   className="glass gradient-border rounded-xl p-6 sm:p-8 flex flex-col sm:flex-row gap-5"
                 >
                   <div className="flex-shrink-0">
-                    <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-primary/10 text-primary">
-                      <HiBriefcase className="w-7 h-7" />
+                    <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-card/80 border border-border/80 overflow-hidden p-1.5 shadow-sm">
+                      <img
+                        src="/images/techtrendo_logo.png"
+                        alt="Tech Trendo"
+                        className="w-full h-full object-contain"
+                      />
                     </div>
                   </div>
                   <div className="flex-1">

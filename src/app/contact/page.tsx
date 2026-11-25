@@ -12,7 +12,7 @@ import AnimatedSection from "@/components/AnimatedSection";
 const contactInfo = [
   { icon: <HiMail className="w-5 h-5" />, label: "Email", value: "kattelpratik007@gmail.com", href: "mailto:kattelpratik007@gmail.com" },
   { icon: <HiPhone className="w-5 h-5" />, label: "Phone", value: "+977 9827388429", href: "tel:+9779827388429" },
-  { icon: <HiLocationMarker className="w-5 h-5" />, label: "Location", value: "Nepal", href: "#" },
+  { icon: <HiLocationMarker className="w-5 h-5" />, label: "Location", value: "Itahari, Nepal", href: "#" },
   { icon: <FaGithub className="w-5 h-5" />, label: "GitHub", value: "Pratik-Kattel", href: "https://github.com/Pratik-Kattel" },
 ];
 

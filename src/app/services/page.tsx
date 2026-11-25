@@ -14,7 +14,7 @@ import {
   SiPostgresql,
   SiMongodb,
 } from "react-icons/si";
-import { Smartphone, Server, Sparkles, ShieldCheck, ChevronDown } from "lucide-react";
+import { Smartphone, Server, Cpu, ShieldCheck, ChevronDown, Check } from "lucide-react";
 
 const services = [
   {
@@ -44,7 +44,7 @@ const services = [
     tags: ["Django", "Python", "Node.js", "Express", "PostgreSQL", "MongoDB"],
   },
   {
-    icon: <Sparkles className="w-7 h-7" />,
+    icon: <Cpu className="w-7 h-7" />,
     title: "AI Integration & Conversational Apps",
     subtitle: "Gemini API & LLM Solutions",
     desc: "Integrating state-of-the-art Artificial Intelligence into mobile and full-stack web applications, such as conversational chatbots, automated data processing, and contextual search.",
@@ -125,7 +125,7 @@ export default function ServicesPage() {
                     <ul className="space-y-2 mb-6">
                       {s.features.map((f, fIdx) => (
                         <li key={fIdx} className="text-xs sm:text-sm text-foreground/90 flex items-start gap-2">
-                          <span className="text-primary font-bold">✓</span>
+                          <Check className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" />
                           <span>{f}</span>
                         </li>
                       ))}

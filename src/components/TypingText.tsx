@@ -7,7 +7,7 @@ const phrases = [
   "Flutter Developer in Nepal",
   "Chief Administrative Officer @ Tech Trendo",
   "Node.js & Django Specialist",
-  "Always Learning 🚀",
+  "Always Learning & Building",
 ];
 
 const TypingText = memo(() => {

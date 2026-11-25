@@ -134,7 +134,7 @@ export default function Home() {
                     Award-Winning Developer & Scholar
                   </h2>
                   <p className="text-xs sm:text-sm text-muted-foreground max-w-xl">
-                    🏆 <strong className="text-foreground">Grand Winner</strong> at MBMBC IdeaX Hackathon 2026 (1st Place / 140 teams) and 🎓 <strong className="text-foreground">AAA Scholarship Recipient 2026</strong> at Itahari International College.
+                    <strong className="text-foreground">Grand Winner</strong> at MBMBC IdeaX Hackathon 2026 (1st Place / 140 teams) and <strong className="text-foreground">AAA Scholarship Recipient 2026</strong> at Itahari International College.
                   </p>
                 </div>
                 <Link

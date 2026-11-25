@@ -3,7 +3,7 @@
 import PageTransition from "@/components/PageTransition";
 import AnimatedSection from "@/components/AnimatedSection";
 import { motion } from "framer-motion";
-import { HiDownload, HiAcademicCap, HiCode, HiLightBulb } from "react-icons/hi";
+import { HiDownload, HiAcademicCap, HiCode, HiLightBulb, HiDeviceMobile } from "react-icons/hi";
 import { HiBriefcase } from "react-icons/hi2";
 import { Trophy, Award } from "lucide-react";
 import AchievementImage from "@/components/ImageModal";
@@ -67,6 +67,7 @@ const experience = [
     role: "Chief Administrative Officer",
     company: "Tech Trendo",
     period: "Oct 2026 — Present",
+    icon: <HiBriefcase className="w-6 h-6 sm:w-7 sm:h-7" />,
     desc: "Promoted from Full Stack Engineer to CAO, taking on broader leadership responsibilities in administration, operations, and organizational coordination.",
     tags: ["Leadership", "Operations", "Coordination", "Present"],
   },
@@ -74,6 +75,7 @@ const experience = [
     role: "Full Stack Engineer",
     company: "Tech Trendo",
     period: "Sep 2026 — Oct 2026",
+    icon: <HiCode className="w-6 h-6 sm:w-7 sm:h-7" />,
     desc: "Developed and maintained full-stack applications, APIs, databases, and user interfaces.",
     tags: ["Flutter", "Django", "Python", "Node.js", "PostgreSQL", "MongoDB"],
   },
@@ -81,6 +83,7 @@ const experience = [
     role: "Flutter Developer",
     company: "Tech Trendo",
     period: "Jun 2026 — Sep 2026",
+    icon: <HiDeviceMobile className="w-6 h-6 sm:w-7 sm:h-7" />,
     desc: "Mobile Application Development with Flutter and Dart — built responsive mobile interfaces, API integrations, and local caching. Promoted to Full Stack Engineer after this role.",
     tags: ["Mobile Application Development", "Flutter", "Dart", "Git"],
   },
@@ -272,12 +275,8 @@ export default function About() {
                   className="glass gradient-border rounded-xl p-6 sm:p-8 flex flex-col sm:flex-row gap-5"
                 >
                   <div className="flex-shrink-0">
-                    <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-card/80 border border-border/80 overflow-hidden p-1.5 shadow-sm">
-                      <img
-                        src="/images/techtrendo_logo.png"
-                        alt="Tech Trendo"
-                        className="w-full h-full object-contain"
-                      />
+                    <div className="inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-primary/10 text-primary border border-primary/20">
+                      {exp.icon}
                     </div>
                   </div>
                   <div className="flex-1">

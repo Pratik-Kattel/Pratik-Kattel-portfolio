@@ -32,6 +32,14 @@ export default function StructuredData() {
     sameAs: [
       "https://github.com/Pratik-Kattel"
     ],
+    award: [
+      "Grand MBMBC IdeaX Hackathon Winner 2026",
+      "AAA Scholarship Recipient 2026 at Itahari International College (IIC)"
+    ],
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "Itahari International College"
+    },
     knowsAbout: [
       "Flutter",
       "Dart",

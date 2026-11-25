@@ -5,6 +5,8 @@ import AnimatedSection from "@/components/AnimatedSection";
 import { motion } from "framer-motion";
 import { HiDownload, HiAcademicCap, HiCode, HiLightBulb } from "react-icons/hi";
 import { HiBriefcase } from "react-icons/hi2";
+import { Trophy, Award } from "lucide-react";
+import AchievementImage from "@/components/ImageModal";
 
 const timeline = [
   { year: "2023", title: "First Lines of Code", desc: "Took the first step into the world of programming, exploring the fundamentals and sparking a lasting curiosity." },
@@ -31,6 +33,32 @@ const education = [
     institution: "Vishwa Adarsha School",
     period: "2024",
     desc: "Completed higher secondary education in management.",
+  },
+];
+
+const achievements = [
+  {
+    icon: <Trophy className="w-7 h-7 text-amber-400" />,
+    title: "Grand Winner — MBMBC IdeaX Hackathon 2026",
+    subtitle: "1st Place Winner out of 140 Teams Across Nepal",
+    desc: "Competed among 140 registered teams, with top 20 selected for the 48-hour physical hackathon in Kathmandu. Through intense teamwork, rapid coding, and real-time execution, our team secured 1st place and took home the Grand Trophy.",
+    tags: ["Grand Winner 2026", "MBMBC IdeaX Hackathon", "48-Hour Hackathon", "National Hackathon", "1st Place"],
+    photos: [
+      { src: "/achievements/ideax_hackathon_photo_1.jpg", alt: "Grand Winner MBMBC IdeaX Hackathon 2026 — Team with Trophy on Stage" },
+      { src: "/achievements/ideax_hackathon_photo_2.jpg", alt: "MBMBC IdeaX Hackathon 2026 — Team & Mentors Celebration" },
+      { src: "/achievements/ideax_hackathon_photo_5.jpg", alt: "IdeaX Hackathon 2026 — Winner Certificate and Trophy" },
+    ],
+  },
+  {
+    icon: <Award className="w-7 h-7 text-primary" />,
+    title: "AAA Scholarship Recipient 2026 — Itahari International College (IIC)",
+    subtitle: "Merit & Academic Excellence Award",
+    desc: "Honored with the prestigious AAA Scholarship at Itahari International College (IIC) in recognition of academic dedication, technical achievement, and leadership as a BSc (Hons) Computing student.",
+    tags: ["AAA Scholarship Recipient 2026", "Itahari International College (IIC)", "Academic Excellence", "BSc (Hons) Computing"],
+    photos: [
+      { src: "/achievements/scholarship_photo_2.jpg", alt: "AAA Scholarship 2026 Felicitation at Itahari International College" },
+      { src: "/achievements/scholarship_photo_3.jpg", alt: "AAA Scholarship 2026 Award Ceremony at IIC" },
+    ],
   },
 ];
 
@@ -84,11 +112,11 @@ export default function About() {
                   About <span className="gradient-text">Me</span>
                 </h1>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  I am a Flutter developer based in Sundarharaincha-Morang / Itahari, Nepal, who also builds backends in Django and Node.js.
+                  I am a Full Stack Flutter Developer based in Sundarharaincha-Morang / Itahari, Nepal, who also builds backends in Django and Node.js.
                   I work at Tech Trendo, where I started as a Flutter developer and became Chief Administrative Officer. I am finishing my BSc (Hons) in Computing at Itahari International College.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  Passionate about building cross-platform mobile apps that are fast, clean, and reliable, and connecting engineering with business vision.
+                  Proud recipient of the <strong className="text-foreground">AAA Scholarship 2026 at IIC</strong> and Grand Winner of the <strong className="text-foreground">MBMBC IdeaX Hackathon 2026</strong>. Passionate about building cross-platform mobile apps that are fast, clean, and reliable.
                 </p>
                 <a
                   href="/cv/Pratik_Kattel_CV.pdf"
@@ -148,6 +176,62 @@ export default function About() {
                     </div>
                     <p className="text-sm font-medium gradient-text mb-2">{edu.institution}</p>
                     <p className="text-sm text-muted-foreground leading-relaxed">{edu.desc}</p>
+                  </div>
+                </motion.div>
+              </AnimatedSection>
+            ))}
+          </div>
+
+          {/* Honors & Achievements Section */}
+          <AnimatedSection>
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-3 text-center">
+              Honors & <span className="gradient-text">Achievements</span>
+            </h2>
+            <p className="text-sm text-muted-foreground text-center mb-10 max-w-xl mx-auto">
+              Recognized for technical excellence, hackathon performance, and academic diligence.
+            </p>
+          </AnimatedSection>
+          <div className="max-w-3xl mx-auto space-y-8 mb-20">
+            {achievements.map((ach, i) => (
+              <AnimatedSection key={ach.title} delay={i * 0.1}>
+                <motion.div
+                  whileHover={{ y: -3 }}
+                  className="glass gradient-border rounded-xl p-6 sm:p-8 space-y-4"
+                >
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                      <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0">
+                        {ach.icon}
+                      </div>
+                      <div>
+                        <h3 className="text-lg sm:text-xl font-bold text-foreground">{ach.title}</h3>
+                        <p className="text-xs font-semibold text-primary">{ach.subtitle}</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    {ach.desc}
+                  </p>
+
+                  {/* Photo Gallery Grid */}
+                  <div className={`grid gap-3 pt-2 ${ach.photos.length === 2 ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-1 sm:grid-cols-3"}`}>
+                    {ach.photos.map((photo, pIdx) => (
+                      <AchievementImage
+                        key={pIdx}
+                        src={photo.src}
+                        alt={photo.alt}
+                        aspect={ach.photos.length === 2 ? "aspect-[4/3]" : "aspect-[3/4] sm:aspect-[4/3]"}
+                      />
+                    ))}
+                  </div>
+
+                  <div className="flex flex-wrap gap-2 pt-2">
+                    {ach.tags.map((t) => (
+                      <span key={t} className="text-xs px-2.5 py-1 rounded-full bg-primary/10 text-primary font-medium">
+                        {t}
+                      </span>
+                    ))}
                   </div>
                 </motion.div>
               </AnimatedSection>

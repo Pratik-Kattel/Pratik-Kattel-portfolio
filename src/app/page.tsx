@@ -122,6 +122,31 @@ export default function Home() {
       {/* Highlights / Strengths */}
       <section className="section-padding">
         <div className="container-narrow mx-auto">
+          {/* Key Achievements Spotlight */}
+          <AnimatedSection>
+            <div className="glass gradient-border rounded-2xl p-6 sm:p-8 mb-16 bg-gradient-to-r from-card/80 via-primary/[0.04] to-card/80">
+              <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div className="space-y-2 text-center md:text-left">
+                  <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                    Recent Honors & Milestones
+                  </span>
+                  <h2 className="text-xl sm:text-2xl font-bold text-foreground">
+                    Award-Winning Developer & Scholar
+                  </h2>
+                  <p className="text-xs sm:text-sm text-muted-foreground max-w-xl">
+                    🏆 <strong className="text-foreground">Grand Winner</strong> at MBMBC IdeaX Hackathon 2026 (1st Place / 140 teams) and 🎓 <strong className="text-foreground">AAA Scholarship Recipient 2026</strong> at Itahari International College.
+                  </p>
+                </div>
+                <Link
+                  href="/about"
+                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-lg text-xs font-semibold bg-primary text-primary-foreground hover:opacity-90 transition-opacity glow-sm whitespace-nowrap"
+                >
+                  View Achievement Photos <HiArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
+            </div>
+          </AnimatedSection>
+
           <AnimatedSection>
             <div className="text-center mb-12">
               <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-3">

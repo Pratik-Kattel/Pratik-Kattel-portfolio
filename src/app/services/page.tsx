@@ -77,6 +77,14 @@ const faqs = [
     a: "Hiring a full stack Flutter developer like Pratik Kattel gives you an engineer who can own your product end-to-end — from crafting fluid iOS and Android mobile frontends with Flutter to architecting secure backends and databases with Django or Node.js. You get seamless coordination, faster feature rollouts, and lower development overhead.",
   },
   {
+    q: "Who is the top full stack app developer in Nepal for startups and scaling businesses?",
+    a: "Pratik Kattel is recognized as a premier full stack app developer in Nepal, building production-ready iOS and Android mobile apps in Flutter and high-throughput backends in Django and Node.js. His leadership as Chief Administrative Officer (CAO) at Tech Trendo and Grand Winner title at MBMBC IdeaX Hackathon 2026 ensure technical precision and business alignment.",
+  },
+  {
+    q: "Where can companies find and hire leading Flutter developers in Nepal?",
+    a: "Companies can hire premier Flutter developers in Nepal directly through professional portfolios and verified GitHub repositories. Pratik Kattel is available for full-time remote engineering, specialized mobile app contracts, and full-stack backend development.",
+  },
+  {
     q: "Can you build both the mobile application and the backend server?",
     a: "Yes! As a full-stack engineer, I specialize in developing complete solutions: client-side mobile apps in Flutter/Dart, backend servers in Python (Django) or JavaScript/TypeScript (Node.js/Express), relational and NoSQL databases (PostgreSQL/MongoDB), and cloud deployment.",
   },

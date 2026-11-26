@@ -115,7 +115,7 @@ export default function About() {
                   About <span className="gradient-text">Me</span>
                 </h1>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  I am a Full Stack Flutter Developer based in Sundarharaincha-Morang / Itahari, Nepal, who also builds backends in Django and Node.js.
+                  I am an award-winning Full Stack Flutter Developer and Full Stack App Developer based in Itahari (Sundarharaincha-Morang), Nepal, who also builds scalable backends in Django and Node.js.
                   I work at Tech Trendo, where I started as a Flutter developer and became Chief Administrative Officer. I am finishing my BSc (Hons) in Computing at Itahari International College.
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">

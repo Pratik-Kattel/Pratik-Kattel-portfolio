@@ -74,7 +74,7 @@ export default function Home() {
               <TypingText />
             </div>
             <p className="text-muted-foreground max-w-md mx-auto lg:mx-0 mb-8 leading-relaxed">
-              Full Stack Flutter Developer from Itahari, Nepal, building high-velocity cross-platform mobile apps with Flutter and scalable backends with Django and Node.js.
+              Premier Full Stack App Developer & Flutter Developer in Nepal based in Itahari. Crafting high-velocity cross-platform mobile apps with Flutter and scalable backends with Django and Node.js.
             </p>
             <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
               <Link
@@ -150,10 +150,10 @@ export default function Home() {
           <AnimatedSection>
             <div className="text-center mb-12">
               <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-3">
-                Full Stack <span className="gradient-text">Flutter Engineering</span>
+                Full Stack App & <span className="gradient-text">Flutter Developer in Nepal</span>
               </h2>
               <p className="text-sm text-muted-foreground max-w-xl mx-auto">
-                Specialized in building end-to-end applications from Itahari, Nepal to global production environments.
+                Ranked among proactive Flutter developers in Nepal, engineering end-to-end mobile applications and robust backends from Itahari to global production environments.
               </p>
             </div>
           </AnimatedSection>

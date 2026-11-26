@@ -3,11 +3,12 @@
 import { useState, useEffect, memo } from "react";
 
 const phrases = [
-  "Full Stack Flutter Developer",
-  "Flutter Developer in Nepal",
+  "Full Stack Flutter Developer in Nepal",
+  "Full Stack App Developer in Nepal",
+  "Flutter Developers in Nepal",
+  "Full Stack Developer in Nepal",
   "Chief Administrative Officer @ Tech Trendo",
   "Node.js & Django Specialist",
-  "Always Learning & Building",
 ];
 
 const TypingText = memo(() => {

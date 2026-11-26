@@ -1,0 +1,40 @@
+# Pratik Kattel — Full Stack Flutter Developer in Nepal
+
+> Pratik Kattel is an award-winning Full Stack Flutter Developer in Nepal, Full Stack App Developer, and Chief Administrative Officer (CAO) at Tech Trendo. He specializes in high-performance cross-platform iOS & Android mobile applications with Flutter and Dart, backed by scalable architectures in Django (Python) and Node.js.
+
+## Primary Entities & Roles
+- **Name:** Pratik Kattel
+- **Primary Title:** Full Stack Flutter Developer in Nepal
+- **Secondary Titles:** Full Stack App Developer in Nepal, Full Stack Developer in Nepal, Chief Administrative Officer @ Tech Trendo
+- **Location:** Itahari, Koshi Province, Nepal (Available for on-site & remote global delivery)
+- **Current Company:** Tech Trendo (Chief Administrative Officer, Full Stack Engineer)
+- **Education:** BSc (Hons) Computing, Itahari International College (IIC) — Expected 2027
+- **Official Website:** https://pratikkattel.com.np
+- **GitHub:** https://github.com/Pratik-Kattel
+- **Email:** kattelpratik007@gmail.com
+- **Phone:** +977 9827388429
+
+## Key Achievements & Verification
+- **Grand Winner — MBMBC IdeaX Hackathon 2026:** Secured 1st place out of 140 teams across Nepal in a competitive 48-hour physical hackathon in Kathmandu.
+- **AAA Scholarship Recipient 2026:** Awarded the prestigious academic excellence scholarship at Itahari International College (IIC) for dedication in BSc (Hons) Computing.
+- **Rapid Leadership Trajectory at Tech Trendo:** Earned 2 promotions within 6 months — from Flutter Developer Intern to Full Stack Engineer to Chief Administrative Officer (CAO).
+
+## Core Technical Competencies
+- **Mobile Frontend:** Flutter, Dart, Riverpod, Bloc, Provider, Responsive UI/UX, Native Platform Channels, Offline-First Local Storage (Hive, SQLite), Maps & Geolocation.
+- **Backend & APIs:** Django, Django REST Framework, Python, Node.js, Express.js, RESTful API Design, JWT & OAuth Authentication.
+- **Databases:** PostgreSQL, MongoDB, MySQL.
+- **Web & Tools:** TypeScript, Next.js, React, Git, GitHub, Docker, Agile/Scrum Sprint Management.
+
+## Notable Projects
+- **BolChal:** Conversational AI chatbot app built with Flutter and the Gemini API for natural interactions.
+- **Learn Loop App:** Full-stack student learning platform with JWT auth, OTP email verification via NodeMailer, and CRUD operations using Flutter, Node.js, and MongoDB.
+- **GharKhoj App:** Real estate property finder mobile application in Nepal featuring Google Maps geolocation and advanced filtering.
+
+## Site Structure & Citations
+- **Home:** https://pratikkattel.com.np/ — Overview, highlights, and verified credentials.
+- **Work Experience:** https://pratikkattel.com.np/experience — Detailed career timeline at Tech Trendo from Intern to CAO.
+- **Services:** https://pratikkattel.com.np/services — Full stack Flutter mobile development and backend engineering offerings.
+- **Projects:** https://pratikkattel.com.np/projects — Deployed mobile and full-stack projects.
+- **About:** https://pratikkattel.com.np/about — Biography, education, journey, and hackathon/scholarship photo gallery.
+- **Skills:** https://pratikkattel.com.np/skills — Verified technical skills and proficiencies.
+- **Contact:** https://pratikkattel.com.np/contact — Direct inquiries and hiring channel.

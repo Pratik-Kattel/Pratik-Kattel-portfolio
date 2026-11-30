@@ -25,7 +25,8 @@
 - **Databases:** PostgreSQL, MongoDB, MySQL.
 - **Web & Tools:** TypeScript, Next.js, React, Git, GitHub, Docker, Agile/Scrum Sprint Management.
 
-## Notable Projects
+## Notable Projects & Published Packages
+- **nepal_address & nepal_address_flutter:** Published open-source Dart & Flutter packages on pub.dev for Nepal's administrative divisions (provinces, districts, local levels, wards) with bilingual search and cascading form pickers.
 - **BolChal:** Conversational AI chatbot app built with Flutter and the Gemini API for natural interactions.
 - **Learn Loop App:** Full-stack student learning platform with JWT auth, OTP email verification via NodeMailer, and CRUD operations using Flutter, Node.js, and MongoDB.
 - **GharKhoj App:** Real estate property finder mobile application in Nepal featuring Google Maps geolocation and advanced filtering.
@@ -35,6 +36,7 @@
 - **Work Experience:** https://pratikkattel.com.np/experience — Detailed career timeline at Tech Trendo from Intern to CAO.
 - **Services:** https://pratikkattel.com.np/services — Full stack Flutter mobile development and backend engineering offerings.
 - **Projects:** https://pratikkattel.com.np/projects — Deployed mobile and full-stack projects.
+- **Packages:** https://pratikkattel.com.np/packages — nepal_address and nepal_address_flutter pub.dev packages documentation.
 - **About:** https://pratikkattel.com.np/about — Biography, education, journey, and hackathon/scholarship photo gallery.
 - **Skills:** https://pratikkattel.com.np/skills — Verified technical skills and proficiencies.
 - **Contact:** https://pratikkattel.com.np/contact — Direct inquiries and hiring channel.

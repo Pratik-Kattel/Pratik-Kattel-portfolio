@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { memo } from "react";
+import Link from "next/link";
 import { HiExternalLink } from "react-icons/hi";
 import { FaGithub } from "react-icons/fa";
 
@@ -64,15 +65,25 @@ const ProjectCard = memo(({ project, index }: Props) => (
           </a>
         )}
         {project.live && (
-          <a
-            href={project.live}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors"
-          >
-            <HiExternalLink className="w-4 h-4" />
-            Live
-          </a>
+          project.live.startsWith("/") ? (
+            <Link
+              href={project.live}
+              className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors font-medium"
+            >
+              <HiExternalLink className="w-4 h-4" />
+              View Package
+            </Link>
+          ) : (
+            <a
+              href={project.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors"
+            >
+              <HiExternalLink className="w-4 h-4" />
+              Live
+            </a>
+          )
         )}
       </div>
     </div>

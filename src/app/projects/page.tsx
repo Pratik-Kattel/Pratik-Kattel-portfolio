@@ -6,6 +6,14 @@ import ProjectCard, { type Project } from "@/components/ProjectCard";
 
 const projects: Project[] = [
   {
+    title: "nepal_address & nepal_address_flutter",
+    description: "Published open-source Dart and Flutter monorepo on pub.dev providing an offline embedded database, bilingual search (English/Nepali/Romanized), and cascading UI address pickers for Nepal's administrative divisions.",
+    tags: ["Dart", "Flutter", "pub.dev", "Zero Dependencies", "Open Source"],
+    github: "https://github.com/Pratik-Kattel/nepal_address",
+    live: "/packages",
+    image: "/images/packages/pub_dev_flutter.png",
+  },
+  {
     title: "BolChal",
     description: "BolChal is a modern conversational chatbot built using Flutter and powered by the Gemini API. It provides a clean and user-friendly interface for real-time, intelligent, and natural conversations inspired by everyday Nepali communication.",
     tags: ["Flutter", "Gemini API", "Dart", "AI"],

@@ -12,6 +12,7 @@ const navItems = [
   { path: "/about", label: "About" },
   { path: "/experience", label: "Experience" },
   { path: "/projects", label: "Projects" },
+  { path: "/packages", label: "Packages" },
   { path: "/skills", label: "Skills" },
   { path: "/services", label: "Services" },
   { path: "/contact", label: "Contact" },
